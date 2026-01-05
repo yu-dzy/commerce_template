@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="/css/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <a class="link" href="/">← Back</a>
+    <h1 class="logo">Product</h1>
+  </header>
+
+  <main class="product-layout">
+    <section class="panel product-main">
+      <div id="productContainer" class="product-container"></div>
+      <p id="productStatus" class="status"></p>
+      <button id="favBtn" class="btn">Favorite</button>
+    </section>
+
+    <aside class="panel product-aside">
+      <h2>Favorites</h2>
+      <div id="favorites" class="favorites"></div>
+    </aside>
+  </main>
+
+  <section class="panel same-brand">
+    <h2>More from the same brand</h2>
+    <div id="sameBrandRow" class="row"></div>
+  </section>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>
